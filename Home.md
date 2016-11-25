@@ -27,10 +27,11 @@ edit manifest.json to add new entry
 Commit and push
 ```bash
 git add manifest.json
-git add downloads
 git ci "New binaries"
 git push origin gh-pages
 ```
+Visit the release page in Github and upload the binary with the tag suffix to the release
+
 Wait a couple of minutes for build
 ```bash
 tl self-update
