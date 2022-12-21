@@ -7,7 +7,7 @@ git tag 0.0.9
 ```
 Build the phar
 ```bash
-box build
+box compile
 ```
 Commit it
 ```bash
